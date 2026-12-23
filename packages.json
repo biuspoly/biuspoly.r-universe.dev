@@ -13,8 +13,8 @@
     "subdir": "r"
   },
   {
-    "package": "empresasbr",
-    "url": "https://github.com/biuspoly/empresasbr",
+    "package": "cnpjr",
+    "url": "https://github.com/biuspoly/cnpjr",
     "subdir": "r"
   }
 ]
