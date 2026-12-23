@@ -1,0 +1,15 @@
+[
+  {
+    "package": "RJud",
+    "url": "https://github.com/biuspoly/RJud"
+  },
+  {
+    "package": "RNFe",
+    "url": "https://github.com/biuspoly/RNFe"
+  },
+  {
+    "package": "veiculosbr",
+    "url": "https://github.com/biuspoly/veiculosbr",
+    "subdir": "r"
+  }
+]
